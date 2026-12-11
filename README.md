@@ -19,10 +19,6 @@ Para usar estas opções, certifique-se de ter o ambiente correspondente instala
   ```bash
   python -m http.server 8000
   ```
-- **Com Python 2 (requer Python 2 instalado):**
-  ```bash
-  python -m SimpleHTTPServer 8000
-  ```
 - **Com Node.js (requer Node.js e o pacote `http-server`):**
   ```bash
   npx http-server
@@ -63,7 +59,7 @@ Depois acesse: `http://localhost:8000`
 
 - Variáveis CSS para reutilização de cores
 - Comentários claros separando seções
-- Mobile-first approach (começa desktop, depois responsividade)
+- Layout adaptativo com estilos base e media queries para telas menores
 
 ### 3. **Responsividade em Camadas**
 
@@ -118,9 +114,11 @@ projeto/
 
 ## 🎨 Features
 
+> **Arquivo do e-book:** este repositório ainda não contém um PDF válido. O script atual baixa apenas um placeholder com o cabeçalho de um PDF, que não é um e-book legível. Adicione o arquivo real para que o fluxo possa ser apresentado como download funcional.
+
 ✅ Design responsivo mobile-first  
 ✅ Countdown automático de 5 segundos  
-✅ Download de e-book com simulação  
+🟡 Fluxo de download demonstrativo; depende de configurar o PDF real  
 ✅ Feedback visual ao usuário  
 ✅ Acessível e semântico  
 ✅ Menu footer com links organizados  
